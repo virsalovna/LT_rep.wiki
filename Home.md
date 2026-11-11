@@ -17,6 +17,12 @@
 * Буллит 3
 
 [это текст ссылки] (https://ya.ru)
-[это изображение] (https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1XZmR49OnuekPogowAmNUhAgNBdzUFkDN2ArkE_DRSDf6OUTOXnx_O1Ny&s=10.jpg)
+
+[это изображение] (https://ru.pinterest.com/pin/230950287138573495/)
+
+Таблица: 
+| Заголовок 1 | Второй заголовок |  Еще один заголовок |
+| -- | -- | -- |
+| Обычная ячейка | Еще одна | Тетья ячейка |
 
 Welcome to the LT_rep wiki!
